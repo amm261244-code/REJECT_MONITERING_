@@ -1,4 +1,4 @@
-// routes/config.tsx
+
 import React from "react";
 
 const Home = React.lazy(() => import("@/pages/Homepage/main/Homepage.Static"));
@@ -9,6 +9,9 @@ const HomeAll = React.lazy(
   () => import("@/pages/Homepage/main/Homepage.Dynamic.all")
 );
 const APP01 = React.lazy(() => import("@/pages/APP01/main/Page"));
+const REJECT = React.lazy(() => import("@/pages/REJECT/main/Reject1"));
+const Reject1 = React.lazy(() => import("@/pages/REJECT/main/Reject copy"));
+const Test_reject = React.lazy(() => import("@/pages/REJECT/main/REJECT"));
 
 export const BASE = "/template-typescript";
 export const ReDirect = "/homepage-static";
@@ -44,5 +47,23 @@ export const routes: AppRoute[] = [
     element: <APP01 />,
     label: "APP01",
     Title: "APP01 ✅",
+  },
+  {
+    path: `${BASE}/REJECT`,
+    element: <REJECT />,
+    label: "REJECT",
+    Title: "REJECT ✅",
+  },
+  {
+    path: `${BASE}/Reject1`,
+    element: <Reject1 />,
+    label: "REJECT1",
+    Title: "REJECT 1 ✅",
+  },
+  {
+    path: `${BASE}/Test_reject`,
+    element: <Test_reject />,
+    label: "Test_reject",
+    Title: "Test_reject ✅",
   },
 ];
